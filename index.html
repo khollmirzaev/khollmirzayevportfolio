@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mening Shaxsiy Saytim</title>
+    <link rel="stylesheet" href="styles.css">
+   
+</head>
+<body>
+    <div class="container" id="mainContainer">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="profile-img">
+                <img src="public/myphoto.jpg" alt="Profil rasmi" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+            </div>
+            <h2>Holmirzayev Muhammadsodiq</h2>
+            <p>Web Dasturchi</p>
+            
+            <ul class="nav-menu">
+                <li><a href="#" onclick="showSection('home')" class="active">🏠 Bosh sahifa</a></li>
+                <li><a href="#" onclick="showSection('about')">👨‍💼 Men haqimda</a></li>
+                <li><a href="#" onclick="showSection('experience')">💼 Tajriba</a></li>
+                <li><a href="#" onclick="showSection('skills')">🎯 Ko'nikmalar</a></li>
+                <li><a href="#" onclick="showSection('portfolio')">📁 Portfolio</a></li>
+                <li><a href="#" onclick="showSection('contact')">📞 Aloqa</a></li>
+            </ul>
+            
+            <div class="contact-info">
+                <h3>Tezkor aloqa</h3>
+                <div class="contact-item">
+                    <span>📧</span>
+                    <span>6367436@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <span>📱</span>
+                    <span>+998 775712008</span>
+                </div>
+                <div class="contact-item">
+                    <span>📍</span>
+                    <span>Andijon, O'zbekiston</span>
+                </div>
+                <div class="contact-item">
+                    <span>🌐</span>
+                    <span>www.mywebsite.uz</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Home Section -->
+            <div id="home" class="section active">
+                <h1>Xush kelibsiz!</h1>
+                <div class="card">
+                    <h3>Salom, men Muhammadsodiq!</h3>
+                    <p>Men junior web dasturchiman xozirda sayt yaratish va telegram bot tuzish bilan shug'ullanaman.</p>
+                    <p>Bu saytda mening hayotim, tajribam, ko'nikmalarim va yaratgan ishlarim haqida to'liq ma'lumot topasiz.</p>
+                </div>
+                
+                <div class="card">
+                    <h3>Nima uchun aynan men bu yolni tanlaganman?</h3>
+                    <ul style="margin-left: 2rem; margin-top: 1rem;">
+                        <li>Chunki bu soxaga ozmning qiziqishim bor</li>
+                        <li>Hozirda zamon talabi</li>
+                        <li>Yuqori maosh olish imkoniyati</li>
+                        <li>Ijodiy va mantiqiy fikrlashni rivojlantirish ga yordam beradi</li>
+                        <li>Kelajakda o'z loyihalarimni yaratish imkoniyati</li>
+                        <li>Doimiy o'rganish va o'z ustimda ishlash imkoniyati</li>
+                        <li>Masofadan ishlash imkoniyati</li>
+                        <li>Texnologiyalarni yaratishda ishtirok etish imkoniyati</li>
+                        <li>Yangi texnologiyalarni o'rganish imkoniyati</li>
+                        <li>Jamoa bilan ishlash va yangi do'stlar orttirish imkoniyati</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- About Section -->
+            <div id="about" class="section">
+                <h1>Men haqimda</h1>
+                <div class="card">
+                    <h3>Shaxsiy ma'lumotlar</h3>
+                    <p><strong>To'liq ism:</strong> Holmirzayev Muhammadsodiq</p>
+                    <p><strong>Tug'ilgan sana:</strong> 3-noyabir, 2008-yil</p>
+                    <p><strong>Millati:</strong> O'zbek</p>
+                    <p><strong>Yashash joyi:</strong> Andijon shahri Baliqchi tumani Chinabod shaxarchasi</p>
+                    <p><strong>Kasbi:</strong> Junior Web Dasturchi</p>
+                    <p><strong>Hobbi:</strong> Musiqa tinglash, sport bilan shug'ullanish</p>
+                </div>
+                
+                <div class="card">
+                    <h3>Ta'lim</h3>
+                    <p><strong>Oliy ta'lim:</strong> Baliqchi Ixtisostlashgan maktabi</p>
+                    <p><strong>Bitirgan yili:</strong> 2026-yil (hozirda o'qiyapman)</p>
+                </div>
+                
+                <div class="card">
+                    <h3>Shaxsiy qiziqishlar</h3>
+                    <ul style="margin-left: 2rem;">
+                        <li>🎵 Musiqa tinglash va gitar chalish</li>
+                        <li>📚 Kitob o'qish (texnik va badiiy adabiyot)</li>
+                        <li>🏃‍♂️ Sport bilan shug'ullanish</li>
+                        <li>🌍 Sayohat qilish va yangi joylarni kashf etish</li>
+                        <li>🎨 Rasm chizish va dizayn</li>
+                        <li>🍳 Yangi taomlar pishirish</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Experience Section -->
+            <div id="experience" class="section">
+                <h1>Ish tajribasi</h1>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <h3>Freelance Web Sahifalar Yaratish (2023 - hozir)</h3>
+                        <p><strong>Faoliyat:</strong></p>
+                        <ul>
+                            <li>HTML, CSS, JavaScript bilan oddiy saytlar yaratish</li>
+                            <li>Do'stlar va tanishlar uchun shaxsiy saytlar qilish</li>
+                            <li>Oddiy landing page'lar yaratish</li>
+                            <li>Telegram bot yaratishni o'rganish</li>
+                            <li>GitHub'da kodlarni saqlash</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <h3>Shaxsiy Loyihalar (2022-2023)</h3>
+                        <p><strong>Faoliyat:</strong></p>
+                        <ul>
+                            <li>O'zim uchun portfolio sayt yaratish</li>
+                            <li>Oddiy kalkulyator va o'yinlar yaratish</li>
+                            <li>CSS animatsiyalar bilan tajriba qilish</li>
+                            <li>Responsive dizayn o'rganish</li>
+                            <li>JavaScript bilan interaktiv elementlar qo'shish</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <h3>Onlayn Kurslar va O'rganish (2021-2022)</h3>
+                        <p><strong>Faoliyat:</strong></p>
+                        <ul>
+                            <li>HTML va CSS asoslarini o'rganish</li>
+                            <li>JavaScript dasturlash tilini boshlash</li>
+                            <li>YouTube orqali darslar ko'rish</li>
+                            <li>Oddiy web sahifalar yaratish</li>
+                            <li>Kod yozishda xatolarni tuzatishni o'rganish</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <h3>Dasturlashga Qiziqish Paydo Bo'lishi (2020-2021)</h3>
+                        <p><strong>Faoliyat:</strong></p>
+                        <ul>
+                            <li>Birinchi marta HTML kodini ko'rish</li>
+                            <li>Internet orqali dasturlash haqida o'qish</li>
+                            <li>Oddiy matn muharririda kod yozishni boshlash</li>
+                            <li>Web saytlar qanday ishlashini tushunish</li>
+                            <li>Dasturlash sohasiga qiziqish paydo bo'lishi</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills Section -->
+            <div id="skills" class="section">
+                <h1>Ko'nikmalar va texnologiyalar</h1>
+                
+                <div class="card">
+                    <h3>Web texnologiyalar</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <strong>HTML5</strong><br>
+                            <small>2 yil tajriba</small>
+                        </div>
+                        <div class="skill-item">
+                            <strong>CSS3</strong><br>
+                            <small>2 yil tajriba</small>
+                        </div>
+                        <div class="skill-item">
+                            <strong>JavaScript</strong><br>
+                            <small>1.5 yil tajriba</small>
+                        </div>
+                        <div class="skill-item">
+                            <strong>Tailwind CSS</strong><br>
+                            <small>1 yil tajriba</small>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3>Dasturlash tillari</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <strong>Python</strong><br>
+                            <small>1 yil tajriba</small>
+                        </div>
+                        <div class="skill-item">
+                            <strong>Git/GitHub</strong><br>
+                            <small>1 yil tajriba</small>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3>Qo'shimcha ko'nikmalar</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <strong>Responsive Design</strong><br>
+                            <small>Boshlang'ich</small>
+                        </div>
+                        <div class="skill-item">
+                            <strong>Telegram Bot</strong><br>
+                            <small>O'rganish jarayonida</small>
+                        </div>
+                        <div class="skill-item">
+                            <strong>VS Code</strong><br>
+                            <small>Kundalik foydalanish</small>
+                        </div>
+                        <div class="skill-item">
+                            <strong>Figma</strong><br>
+                            <small>Asosiy bilim</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Portfolio Section -->
+            <div id="portfolio" class="section">
+                <h1>Mening ishlarim</h1>
+                
+                <div class="card">
+                    <h3>O'rganish jarayonidagi loyihalar</h3>
+                    <div class="gallery">
+                        <a href="landing-page.html" target="_blank" class="gallery-item">
+                            👤<br><small>Landing Page</small>
+                        </a>
+                        <a href="calculator.html" target="_blank" class="gallery-item">
+                            🧮<br><small>Kalkulyator</small>
+                        </a>
+                        <a href="todo-list.html" target="_blank" class="gallery-item">
+                            📝<br><small>To-Do List</small>
+                        </a>
+                        <a href="#about" onclick="showSection('about')" class="gallery-item">
+                            📄<br><small>Portfolio Sayt</small>
+                        </a>
+                    </div>
+                    <p style="margin-top: 1rem; color: #7f8c8d; font-style: italic;">
+                        * Bu loyihalar o'rganish jarayonida yaratilgan va hali professional darajada emas
+                    </p>
+                </div>
+                
+                <div class="card">
+                    <h3>Kelajakdagi rejalar</h3>
+                    <ul style="margin-left: 2rem;">
+                        <li>🎯 React.js o'rganish</li>
+                        <li>🎯 Node.js bilan backend yaratish</li>
+                        <li>🎯 Ma'lumotlar bazasi bilan ishlash</li>
+                        <li>🎯 Haqiqiy mijozlar uchun loyihalar qilish</li>
+                        <li>🎯 Telegram bot yaratishni mukammallashtirish</li>
+                        <li>🎯 Freelance ishlarni boshlash</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h3>GitHub loyihalarim</h3>
+                    <p>Barcha kodlarimni GitHub'da saqlayaman va ochiq manbali loyihalarda ishtirok etishga harakat qilaman.</p>
+                    <p style="margin-top: 1rem;">
+                        <a href="#" style="color: #3498db; text-decoration: none;">
+                            🔗 GitHub profilim ko'rish
+                        </a>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Contact Section -->
+            <div id="contact" class="section">
+                <h1>Aloqa</h1>
+                
+                <div class="card">
+                    <h3>Men bilan bog'laning</h3>
+                    <p>Loyiha bo'yicha savollaringiz bormi? Hamkorlik qilishni xohlaysizmi? Menga quyidagi usullar orqali murojaat qilishingiz mumkin:</p>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; margin-top: 2rem;">
+                        <div style="text-align: center; padding: 1rem; background: #ecf0f1; border-radius: 5px;">
+                            <div style="font-size: 2rem; margin-bottom: 0.5rem;">📧</div>
+                            <strong>Email</strong><br>
+                            <a href="mailto:6367436@gmail.com">6367436@gmail.com</a>
+                        </div>
+                        
+                        <div style="text-align: center; padding: 1rem; background: #ecf0f1; border-radius: 5px;">
+                            <div style="font-size: 2rem; margin-bottom: 0.5rem;">📱</div>
+                            <strong>Telefon</strong><br>
+                            <a href="tel:+998775712008">+998 775712008</a>
+                        </div>
+                        
+                        <div style="text-align: center; padding: 1rem; background: #ecf0f1; border-radius: 5px;">
+                            <div style="font-size: 2rem; margin-bottom: 0.5rem;">💬</div>
+                            <strong>Telegram</strong><br>
+                            <a href="https://t.me/username">@username</a>
+                        </div>
+                        
+                        <div style="text-align: center; padding: 1rem; background: #ecf0f1; border-radius: 5px;">
+                            <div style="font-size: 2rem; margin-bottom: 0.5rem;">💼</div>
+                            <strong>LinkedIn</strong><br>
+                            <a href="#">linkedin.com/in/username</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3>Xabar yuborish</h3>
+                    <form style="display: grid; gap: 1rem;">
+                        <input type="text" placeholder="Ismingiz" style="padding: 0.8rem; border: 1px solid #ddd; border-radius: 5px;">
+                        <input type="email" placeholder="Email manzilingiz" style="padding: 0.8rem; border: 1px solid #ddd; border-radius: 5px;">
+                        <input type="text" placeholder="Mavzu" style="padding: 0.8rem; border: 1px solid #ddd; border-radius: 5px;">
+                        <textarea placeholder="Xabaringiz" rows="5" style="padding: 0.8rem; border: 1px solid #ddd; border-radius: 5px; resize: vertical;"></textarea>
+                        <button type="submit" style="padding: 1rem; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 1rem;">Xabar yuborish</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+   
+</body>
+</html>
